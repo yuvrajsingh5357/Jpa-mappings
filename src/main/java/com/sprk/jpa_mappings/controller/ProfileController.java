@@ -17,8 +17,6 @@ public class ProfileController {
 
     private final ProfileService profileService;
 
-
-
     @GetMapping("/user_id/{user_id}")
     public ResponseEntity<?> getProfile(@PathVariable Long user_id) {
         return ResponseEntity.ok().body(profileService.getProfile(user_id));
